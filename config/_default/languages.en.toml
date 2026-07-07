@@ -1,0 +1,21 @@
+languageCode = "en"
+languageName = "English"
+weight = 1
+
+title = "Ariel Offenstadt"
+
+[params]
+  dateFormat = "January 2006"
+  description = "Personal academic website"
+
+[params.author]
+  name = "Ariel Offenstadt"
+  image = "img/4new.png"
+  headline = "PhD Student in applied mathematics"
+  bio = "BIO"
+  links = [
+    { email = "ariel.offenstadt@math.cnrs.fr" },
+    { google-scholar = "https://scholar.google.com/" },
+    { github = "https://github.com/" },
+    { linkedin = "https://www.linkedin.com/" },
+  ]

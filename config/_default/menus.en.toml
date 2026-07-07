@@ -1,0 +1,12 @@
+# -- Main Menu --
+
+[[main]]
+  name = "Research"
+  pageRef = "research"
+  weight = 10
+
+[[main]]
+  identifier = "appearance"
+  weight = 90
+  [main.params]
+    action = "appearance"

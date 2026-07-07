@@ -1,0 +1,14 @@
+# Replace USERNAME with your GitHub username, e.g. "https://leira.github.io/".
+# On GitHub Pages the deploy workflow overrides this automatically, so it only
+# affects local `hugo serve` previews.
+baseURL = "https://USERNAME.github.io/"
+theme = "congo"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+summaryLength = 0
+
+[pagination]
+  pagerSize = 20
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
