@@ -34,3 +34,7 @@ enableImageLazyLoading = true
   showBreadcrumbs = false
   showSummary = false
   groupByYear = false
+
+[verification]
+  google = "s2CEZU9iSV_223iI0qhWxlnmI3mTubxFszpasa2Q5QA"
+	
