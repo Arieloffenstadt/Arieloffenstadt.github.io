@@ -9,7 +9,7 @@ layout: "simple"
 
 **Moment duality and propagation of exchangeability.**
 
-Ariel Offenstadt, Adrian Gonzalez Cansanova, Arno Siri Jégousse.
+Ariel Offenstadt, Adrian Gonzalez Casanova, Arno Siri Jégousse.
 
 *Preprint*, 2026.
 [[arXiv](https://arxiv.org/pdf/2606.28174)]
