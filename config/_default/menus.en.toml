@@ -13,7 +13,7 @@
 
 [[main]]
   name = "CV"
-  url = "/CV.pdf"
+  url = "/cv.pdf"
   weight = 20
   [main.params]
     target = "_blank"
